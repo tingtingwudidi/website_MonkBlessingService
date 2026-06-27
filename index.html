@@ -1,0 +1,226 @@
+<!-- Monk Blessing Services Module -->
+<style>
+    /* Monk Blessing Module Styles - Scoped to avoid conflicts */
+    .mb-container {
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    .mb-content-box {
+        background: rgba(180, 110, 50, 0.4);
+        border: 2px solid rgba(255, 255, 255, 0.3);
+        border-radius: 10px;
+        padding: 60px 40px;
+        backdrop-filter: blur(5px);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    }
+
+    .mb-header {
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    .mb-header h1 {
+        color: #FFFFFF;
+        font-size: 36px;
+        font-weight: bold;
+        margin-bottom: 5px;
+        letter-spacing: 2px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        margin: 0;
+    }
+
+    .mb-header p {
+        color: #FFFFFF;
+        font-size: 16px;
+        letter-spacing: 1px;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+        margin: 0;
+    }
+
+    .mb-services-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 50px;
+        margin-bottom: 40px;
+    }
+
+    .mb-service-item {
+        text-align: center;
+        cursor: pointer;
+        transition: transform 0.3s ease;
+        text-decoration: none;
+    }
+
+    .mb-service-item:hover {
+        transform: scale(1.05);
+    }
+
+    .mb-circle {
+        width: 120px;
+        height: 120px;
+        margin: 0 auto 15px;
+        border-radius: 50%;
+        overflow: hidden;
+        border: 3px solid rgba(255, 255, 255, 0.5);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        background: #C4A57B;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 60px;
+        transition: all 0.3s ease;
+    }
+
+    .mb-service-item:hover .mb-circle {
+        border-color: rgba(255, 255, 255, 0.9);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+        transform: scale(1.08);
+    }
+
+    .mb-circle-1 { background: linear-gradient(135deg, #FFB84D 0%, #FFA500 100%); }
+    .mb-circle-2 { background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%); }
+    .mb-circle-3 { background: linear-gradient(135deg, #FF6B6B 0%, #DC143C 100%); }
+    .mb-circle-4 { background: linear-gradient(135deg, #8B7355 0%, #A0826D 100%); }
+    .mb-circle-5 { background: linear-gradient(135deg, #87CEEB 0%, #4682B4 100%); }
+    .mb-circle-6 { background: linear-gradient(135deg, #FF69B4 0%, #FF1493 100%); }
+
+    .mb-service-item h3 {
+        color: #FFFFFF;
+        font-size: 16px;
+        font-weight: bold;
+        margin-bottom: 3px;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+        margin: 0;
+    }
+
+    .mb-service-item p {
+        color: #FFFFFF;
+        font-size: 12px;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+        font-weight: 500;
+        margin: 0;
+    }
+
+    .mb-footer {
+        text-align: center;
+        padding-top: 20px;
+        border-top: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .mb-footer h3 {
+        color: #FFFFFF;
+        font-size: 18px;
+        margin-bottom: 3px;
+        letter-spacing: 2px;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+        margin: 0;
+    }
+
+    .mb-footer p {
+        color: rgba(255, 255, 255, 0.9);
+        font-size: 11px;
+        letter-spacing: 1px;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+        margin: 0;
+    }
+
+    @media (max-width: 768px) {
+        .mb-services-grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .mb-circle {
+            width: 100px;
+            height: 100px;
+            font-size: 50px;
+        }
+
+        .mb-header h1 {
+            font-size: 28px;
+        }
+
+        .mb-content-box {
+            padding: 40px 25px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .mb-services-grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .mb-circle {
+            width: 85px;
+            height: 85px;
+            border-width: 2px;
+            font-size: 40px;
+        }
+
+        .mb-header h1 {
+            font-size: 24px;
+        }
+
+        .mb-service-item h3 {
+            font-size: 13px;
+        }
+
+        .mb-service-item p {
+            font-size: 11px;
+        }
+    }
+</style>
+
+<div class="mb-container">
+    <div class="mb-content-box">
+        <div class="mb-header">
+            <h1>高僧祈福服务</h1>
+            <p>Monk Blessing Services</p>
+        </div>
+
+        <div class="mb-services-grid">
+            <a href="https://www.lordbuddha.org.sg/event/sangkatang-offerings-to-monks/" target="_blank" class="mb-service-item">
+                <div class="mb-circle mb-circle-1">🙏</div>
+                <h3>供养僧人</h3>
+                <p>Sangkatang</p>
+            </a>
+
+            <a href="https://www.lordbuddha.org.sg/event/gold-foils-blessing/" target="_blank" class="mb-service-item">
+                <div class="mb-circle mb-circle-2">✨</div>
+                <h3>贴金祈福</h3>
+                <p>Gold Foils Blessing</p>
+            </a>
+
+            <a href="https://wa.me/p/9775215089241586/6592966180" target="_blank" class="mb-service-item">
+                <div class="mb-circle mb-circle-3">🚗</div>
+                <h3>车祈福</h3>
+                <p>Car Blessing</p>
+            </a>
+
+            <a href="https://www.lordbuddha.org.sg/event/wealth-bucket/" target="_blank" class="mb-service-item">
+                <div class="mb-circle mb-circle-4">💰</div>
+                <h3>经文钱桶</h3>
+                <p>Wealth Bucket</p>
+            </a>
+
+            <a href="https://wa.me/p/23933443689582590/6592966180" target="_blank" class="mb-service-item">
+                <div class="mb-circle mb-circle-5">💧</div>
+                <h3>冲花水</h3>
+                <p>Flower Bathing</p>
+            </a>
+
+            <a href="javascript:void(0)" onclick="alert('请参考高僧祈福时间，无需预定，欢迎您直接前来寺庙参拜。\n\nPlease refer to the Monk Blessing schedule. No booking required. You are welcome to visit the temple directly for your prayers.')" class="mb-service-item">
+                <div class="mb-circle mb-circle-6">🌟</div>
+                <h3>日常祈福</h3>
+                <p>General Blessing</p>
+            </a>
+        </div>
+
+        <div class="mb-footer">
+            <h3>三宝佛光寺</h3>
+            <p>LORD BUDDHA TEMPLE</p>
+        </div>
+    </div>
+</div>
